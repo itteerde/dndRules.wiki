@@ -8,7 +8,7 @@
 1. if you take more falling damage than your Con score, you must make a Con save equal to the damage taken or drop to 0 HP and start making death saves.
 1. death saves are always rolled at the start of your turn and are rolled before any other effect that occurs at the start of your turn.
 1. failed death saves do not go away when you regain consciousness. Rather, they are removed after a short rest. One failed death save may also be removed with a casting of Lesser Restoration. Greater Restoration can remove all of them at once.
-1. you may always take an automatic success on a death save in return for a lingering injury (rolled from the DMG).
+1. you may always take an automatic success on a death save in return for a [Lingering Injury](https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop#LingeringInjuries) (rolled from the [DMG](https://www.dndbeyond.com/sources/dmg)).
 
 # Rime of the Frostmaiden
 
