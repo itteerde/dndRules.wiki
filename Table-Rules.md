@@ -13,3 +13,4 @@
 # Rime of the Frostmaiden
 
 1. you can take a total number of [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) per [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest) equal to your prof modifier, and half of your [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) rounded up only take 10 minutes to complete.
+1. any creature that rolls a natural 1 on an attack roll grants advantage on the next attack made against it until the start of its next turn.
