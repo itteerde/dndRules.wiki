@@ -11,6 +11,12 @@
 1. failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
 1. you may always take an automatic success on a [Death Save](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) in return for a [Lingering Injury](https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop#LingeringInjuries) (rolled from the [DMG](https://www.dndbeyond.com/sources/dmg)).
 
+
+# Foundry Specific
+1. When targeting AoE's `MeasuringTemplate` along grid lines in order to affect more squares, such as a 5ft wide ray hitting all in a 10ft corridor, those being hit *half square* get Advantage for their Saves.
+1. Auras have, if measured with `MeasuringTemplate` a range of Range plus 2.5ft.
+
+
 # Rime of the Frostmaiden
 
 1. you can take a total number of [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) per [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest) equal to your prof modifier, and half of your [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) rounded up only take 10 minutes to complete.
