@@ -10,6 +10,7 @@
 1. [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) are always rolled at the start of your turn and are rolled before any other effect that occurs at the start of your turn.
 1. failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
 1. you may always take an automatic success on a [Death Save](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) in return for a [Lingering Injury](https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop#LingeringInjuries) (rolled from the [DMG](https://www.dndbeyond.com/sources/dmg)).
+1. when a creature is gaining cover against your ranged attacks from one of your allies, if you roll a natural 1 on your attack, you hit your ally instead.
 
 
 # Foundry Specific
