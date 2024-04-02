@@ -22,3 +22,41 @@
 
 1. you can take a total number of [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) per [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest) equal to your prof modifier, and half of your [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) rounded up only take 10 minutes to complete.
 1. any creature that rolls a natural 1 on an attack roll grants advantage on the next attack made against it until the start of its next turn.
+
+
+# Spelljammer
+
+## Firearms and Explosives in Spelljammer
+
+The following firearm and explosive rules replace those found in the *Dungeon Master Guide*.
+
+### Firearms
+
+This campaign uses Mathew Mercer’s firearm rules as its baseline. Those rules can be found here: https://www.dndbeyond.com/subclasses/gunslinger.
+
+Mercer’s “pistol” is known as a “flintlock revolver” and his musket is known as a “long musket.” His blunderbuss has the “two handed” property added to it. A new weapon named the “dragon” has been added to the game. It is a 250gp firearm that weighs 5 lbs, does 2d6 damage, and is one handed, but is otherwise identical to the blunderbuss. The game also includes a “hand cannon,” whose stats are identical to the pistol from the DMG, and an “arquebus,” whose stats are identical to the musket from the DMG. The hand cannon costs 100gp and the arquebus costs 250gp.
+
+The Giff Firearms Mastery feature provides the following benefits instead of what it normally grants in the RAW:
+
+```txt
+Firearms Mastery. You have a mystical connection to firearms that traces back to the gods of the giff, who delighted in such weapons. You have proficiency with all firearms and ignore the misfire property of any firearm. In addition, attacking at long range with a firearm doesn’t impose disadvantage on your attack roll.
+```
+
+### Explosives
+
+**Bomb:** As an action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 10 feet of that point takes 3d6 fire damage. A successful DC 12 Dexterity saving throw halves the damage.
+
+**Smokepowder:** Smokepowder is chiefly used to propel shot out of the barrels of firearms, or it is formed into a bomb. Smokepowder is sold in small wooden kegs and in water-resistant powder-horns. Characters proficient with Alchemist’s Supplies can craft smokepowder.
+
+Setting fire to a container full of smokepowder can cause it to explode, dealing fire damage to creatures within 10 feet of it (3d6 for a powder horn, 7d6 for a keg). A successful DC 12 Dexterity saving throw halves the damage. Setting fire to a quantity of smokepowder about equal to what one would use to load a firearm causes the substance to flare for 1 round, shedding bright light in a 30-foot radius and dim light for an additional 30 feet.
+
+A horn holds enough smokepowder to fire personal firearms. A character who is not in possession of a smokepowder horn cannot fire a personal firearm. At the end of any combat encounter in which a character fired a personal firearm at least once, they must roll 1d10. On a roll of a 1, their smokepowder horn is empty.
+
+A keg holds enough powder to fire shipboard siege weapons. A ship that is not holding at least as many smokepowder kegs as the damage dice of a weapon it is attempting to fire cannot fire that weapon. At the end of any combat encounter in which a ship fires a smokepowder siege weapon at least once, it must roll a number of d10s equal to the highest damage dice of any smokepowder weapon it has fired during that encounter. Every d10 that comes up with a result of a 1 empties one smokepowder keg. A keg can also be used to refill a smokepowder horn. After doing so, a character should roll 1d10. On a roll of a 1, the smokepowder keg is emptied. 
+
+**Firearm Ammunition and Explosives**
+| **Ammunition** | **Cost** | **Weight** |
+| --- | --- | --- |
+| Bomb | 150 gp | 1 lb. |
+| Smokepowder, Keg | 250 gp | 20 lb. (full) |
+| Smokepowder, Powder Horn | 35 gp | 2 lb. (full) |
