@@ -60,3 +60,35 @@ A keg holds enough powder to fire shipboard siege weapons. A ship that is not ho
 | Bomb | 150 gp | 1 lb. |
 | Smokepowder, Keg | 250 gp | 20 lb. (full) |
 | Smokepowder, Powder Horn | 35 gp | 2 lb. (full) |
+
+
+### New Feat
+
+The following feat replaces "Gunner" from *Tasha’s Cauldron of Everything*.
+
+**Smokepowder Expert**
+You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
+following benefits.
+- If you are not already proficient with firearms, you gain proficiency with firearms.
+- Being within 5 feet of a hostile creature doesn’t impose disadvantage on your ranged attack rolls with a one-handed firearm, and if you are wielding a one-handed firearm, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your firearm. If your weapon has the reload property, it must be loaded to make this attack.
+- You do not suffer disadvantage to long-range attacks made with a two-handed firearm or a smokepowder siege weapon.
+- The DC to avoid taking full damage from bombs you throw or smokepowder you ignite is equal to 8 + your proficiency modifier + your Dexterity or Wisdom modifier (your choice).
+
+
+### Alchemist's Supplies
+
+The following text replaces that found in *Xanathar’s Guide to Everything*.
+
+| **Activity** | **DC** |
+| --- | --- |
+| Create a puff of thick smoke | 10 |
+| Identify a poison | 10 |
+| Identify a substance | 15 |
+| Start a fire | 15 |
+| Neutralize Acid | 20 |
+
+Alchemist’s Supplies enable a character to produce useful concoctions, such as acid or alchemist’s fire.
+- Components. Alchemist’s supplies include two glass beakers, a metal frame to hold a beaker in place over an open flame, a glass stirring rod, a small mortar and pestle, and a pouch of common alchemical ingredients, including salt, powdered iron, and purified water.
+- Arcana. Proficiency with alchemist’s supplies allows you to unlock more information on Arcana checks involving potions and similar materials.
+- Investigation. When you inspect an area for clues, proficiency with alchemist’s supplies grants additional insight into chemicals or other substances that might have been used in the area.
+- Alchemical Crafting. You can use this tool proficiency to create alchemical items. A character can spend money to collect raw materials, which weigh 1 pound for every 50gp spent. The DM can allow a character to make a check using the indicated skill with advantage. As part of a long rest, you can use alchemist’s supplies to make one dose of acid, alchemist’s fire, antitoxin, oil, perfume, or soap. You may also try to make enough smokepowder to refill a horn. Subtract half the value of the created item from the total gp worth of raw materials you are carrying. If you are trying to make smokepowder horn, you must make a DC 15 tool check to successfully craft the smokepowder. Proficiency in Nature or Religion (depending on the crystal sphere in which the smokepowder is being crafted) can grant advantage on this check. On a failure, the alchemical materials used to try and craft the smokepowder are wasted. 
