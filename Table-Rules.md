@@ -39,7 +39,7 @@ Mercer’s “pistol” is known as a “flintlock revolver” and his musket is
 The Giff Firearms Mastery feature provides the following benefits instead of what it normally grants in the RAW:
 
 
-<div style="background-color:grey;">Firearms Mastery. You have a mystical connection to firearms that traces back to the gods of the giff, who delighted in such weapons. You have proficiency with all firearms and ignore the misfire property of any firearm. In addition, attacking at long range with a firearm doesn’t impose disadvantage on your attack roll.</div>
+<table style="background-color:grey;"><tr><td>Firearms Mastery. You have a mystical connection to firearms that traces back to the gods of the giff, who delighted in such weapons. You have proficiency with all firearms and ignore the misfire property of any firearm. In addition, attacking at long range with a firearm doesn’t impose disadvantage on your attack roll.</td></tr></div></table>
 
 
 ### Explosives
