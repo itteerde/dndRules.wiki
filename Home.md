@@ -1,1 +1,2 @@
-[[Table Rules]]
+- [[Table Rules]]
+- [Ship Combat Rules](https://github.com/itteerde/dndRules/blob/main/Shipscale%20Combat%20Rules.pdf)
