@@ -1,6 +1,6 @@
 # Dave's Default
 
-1. add the following to the Rules Glossary:
+1. Add the following to the Rules Glossary:
 ### Extended Rest
 An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch.
 
