@@ -3,20 +3,15 @@
 1. ### Extended Rest
     <p>Add the following to the Rules Glossary: An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch. During sleep, you have the Unconscious condition. After you finish an Extended Rest, you must wait at least 16 hours before starting another one.</p>
     <p>**Benefits of the Rest.** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits:</p>
-
-*Extended Rest Counter.* Your count of successfully taken extended rests increases by one.
-
-*Regain Hit Point Dice.* At the end of the Extended Rest, you regain half your total Hit Point Dice. 
-
-*Spend Hit Point Dice.* Before regaining your hit point dice, you can spend one or more of your Hit Point Dice as if you had also taken a Short Rest.
-
-*Special Features.* Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description as if you had taken a Short Rest.
-
-**Interrupting the Rest.** An Extended Rest is stopped by the following interruptions:
-- Rolling Initiative
-- Casting a spell other than a cantrip
-- Taking any damage
-- 1 hour of walking or other physical exertion
+    <p>*Extended Rest Counter.* Your count of successfully taken extended rests increases by one.</p>
+    <p>*Regain Hit Point Dice.* At the end of the Extended Rest, you regain half your total Hit Point Dice.</p>
+    <p>*Spend Hit Point Dice.* Before regaining your hit point dice, you can spend one or more of your Hit Point Dice as if you had also taken a Short Rest.</p>
+    <p>*Special Features.* Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description as if you had taken a Short Rest.</p>
+    <p>**Interrupting the Rest.** An Extended Rest is stopped by the following interruptions:</p>
+    - Rolling Initiative
+    - Casting a spell other than a cantrip
+    - Taking any damage
+    - 1 hour of walking or other physical exertion
 
 If you rested at least 1 hour before your interruption, you gain the benefits of a Short Rest. _See also_ "Short Rest."
 You can resume an Extended Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.  
