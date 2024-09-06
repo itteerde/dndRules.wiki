@@ -8,6 +8,7 @@
     *Regain Hit Point Dice.* At the end of the Extended Rest, you regain half your total Hit Point Dice.\
     *Spend Hit Point Dice.* Before regaining your hit point dice, you can spend one or more of your Hit Point Dice as if you had also taken a Short Rest.\
     *Special Features.* Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description as if you had taken a Short Rest.\
+    \
     **Interrupting the Rest.** An Extended Rest is stopped by the following interruptions:
     - Rolling Initiative
     - Casting a spell other than a cantrip
