@@ -6,8 +6,10 @@ An Extended Rest is a period of extended downtime—at least 8 hours—available
 \
 During sleep, you have the Unconscious condition. After you finish an Extended Rest, you must wait at least 16 hours before starting another one. 
 \
-**Benefits of the Rest.** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits: 
-**Coterminous Short Rests. **Each waking hour of an Extended Rest may be used as a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest).
+**Benefits of the Rest.
+** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits: 
+**Coterminous Short Rests. 
+**Each waking hour of an Extended Rest may be used as a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest).
 **Extended Rest Counter.** Your count of successfully taken extended rests increases by one.
 **Regain Hit Point Dice.** At the end of the Extended Rest, you regain half your total Hit Point Dice. 
 \
