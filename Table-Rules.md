@@ -1,9 +1,8 @@
 # Dave's Default
 
 1. ### Extended Rest
-    Add the following to the Rules Glossary: An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch. During sleep, you have the Unconscious condition. After you finish an Extended Rest, you must wait at least 16 hours before starting another one. 
-
-**Benefits of the Rest.** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits: 
+    <p>Add the following to the Rules Glossary: An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch. During sleep, you have the Unconscious condition. After you finish an Extended Rest, you must wait at least 16 hours before starting another one.</p>
+    <p>**Benefits of the Rest.** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits:</p>
 
 *Extended Rest Counter.* Your count of successfully taken extended rests increases by one.
 
