@@ -3,16 +3,15 @@
 1. Add the following to the Rules Glossery:
 ### Extended Rest
 An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch.
-\
+
 During sleep, you have the Unconscious condition. After you finish an Extended Rest, you must wait at least 16 hours before starting another one. 
-\
-**Benefits of the Rest.
-** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits: 
-**Coterminous Short Rests. 
-**Each waking hour of an Extended Rest may be used as a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest).
-**Extended Rest Counter.** Your count of successfully taken extended rests increases by one.
-**Regain Hit Point Dice.** At the end of the Extended Rest, you regain half your total Hit Point Dice. 
-\
+
+**Benefits of the Rest.** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits: 
+\**Coterminous Short Rests. 
+\**Each waking hour of an Extended Rest may be used as a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest).
+\**Extended Rest Counter.** Your count of successfully taken extended rests increases by one.
+\**Regain Hit Point Dice.** At the end of the Extended Rest, you regain half your total Hit Point Dice. 
+
 _Interrupting the Rest._ An Extended Rest is stopped by the following interruptions:
 •	Rolling Initiative
 •	Casting a spell other than a cantrip
