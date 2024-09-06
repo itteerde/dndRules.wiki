@@ -1,6 +1,6 @@
 # Dave's Default
 
-1. Add the following to the Rules Glossery:
+1. add the following to the Rules Glossary:
 ### Extended Rest
 An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch.
 
@@ -23,7 +23,30 @@ During sleep, you have the Unconscious condition. After you finish an Extended R
 - 1 hour of walking or other physical exertion
 
 If you rested at least 1 hour before your interruption, you gain the benefits of a Short Rest. _See also_ "Short Rest."
-You can resume an Extended Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.   
+You can resume an Extended Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.  
+1. Replace the following in the Rules Glossary:
+### Long Rest
+After a creature has taken 2 Extended Rests, it may choose to make its third Extended Rest a Long Rest. The rest is taken exactly like an Extended Rest, except that after making their third Extended Rest a Long Rest, they may not do so again for 64 hours. 
+
+**Benefits of the Rest.** To start a Long Rest, you must have at least 1 Hit Point and have two completed Extended Rests on your counter. When you finish the rest, you gain the following benefits:
+
+*Regain All HD.* You regain all spent Hit Point Dice. If your Hit Point maximum was reduced, it returns to normal.
+
+*Ability Scores Restored.* If any of your ability scores were reduced, they return to normal.
+
+*Exhaustion Reduced.* If you have the [Exhaustion](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ExhaustionCondition) condition, its level decreases by 1.
+
+*Special Features.* Some features are recharged by a Long Rest. If you have such a feature, it recharges in the way specified in its description.
+
+**Interrupting the Rest.** A Long Rest is stopped by the following interruptions:
+- Rolling [Initiative](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#Initiative)
+- Casting a spell other than a cantrip
+- Taking any damage
+- 1 hour of walking or other physical exertion
+
+If you rested at least 1 hour before the interruption, you gain the benefits of a Short Rest. _See also_ “[Short Rest](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ShortRest).”
+
+You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.
 1. the location of your Extended Rest can affect its quality. For example, taking an Extended Rest in a particularly uncomfortable location--such as a failed effort to produce a comfortable campsite in the wilderness--will protect you from Going Without an Extended Rest, but it will not count towards the three Extended Rests required for a [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest). Alternatively, when sleeping in an environment that is Comfortable, a character need only take two Extended Rests to gain the benefit of a [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest). Even more comfortable environments, such as a Wealthy tavern room, could allow a character to gain the benefits of a [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest) with a single Extended Rest.      
 1. the party must use a [Healer’s Kit](https://www.dndbeyond.com/equipment/healers-kit) or make a DC 10 medicine check to use [Hit Dice](https://www.dndbeyond.com/sources/phb/step-by-step-characters#HitPointsandHitDice) to heal during a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest).
 1. if using a medicine check, this check is made after [Hit Dice](https://www.dndbeyond.com/sources/phb/step-by-step-characters#HitPointsandHitDice) are rolled. On a failure, you heal normally, but then take damage equal to half the [Hit Dice](https://www.dndbeyond.com/sources/phb/step-by-step-characters#HitPointsandHitDice) rolled (rounded up, but no Con mod added). For example, if you rolled 4d10+4 healing from hit dice, you would take 2d10 damage.
