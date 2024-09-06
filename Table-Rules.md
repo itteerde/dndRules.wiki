@@ -14,7 +14,7 @@
     - Casting a spell other than a cantrip
     - Taking any damage
     - 1 hour of walking or other physical exertion\
-    \
+    
     If you rested at least 1 hour before your interruption, you gain the benefits of a Short Rest. _See also_ "Short Rest." You can resume an Extended Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.
 1. ## Long Rest
     Replace the following in the Rules Glossary: After a creature has taken 2 Extended Rests, it may choose to make its third Extended Rest a Long Rest. The rest is taken exactly like an Extended Rest, except that after making their third Extended Rest a Long Rest, they may not do so again for 64 hours.\
@@ -30,7 +30,7 @@
     - Casting a spell other than a cantrip
     - Taking any damage
     - 1 hour of walking or other physical exertion\
-    \
+    
     If you rested at least 1 hour before the interruption, you gain the benefits of a Short Rest. _See also_ “[Short Rest](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ShortRest).”
     \
     You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.
