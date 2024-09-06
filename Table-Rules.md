@@ -1,6 +1,6 @@
 # Dave's Default
 
-1. ### Extended Rest
+1. ## Extended Rest
     Add the following to the Rules Glossary: An Extended Rest is a period of extended downtime—at least 8 hours—available to any creature. During an Extended Rest, you sleep for at least 6 hours and perform no more than 2 hours of light activity, such as reading, talking, eating, or standing watch. During sleep, you have the Unconscious condition. After you finish an Extended Rest, you must wait at least 16 hours before starting another one.\
     \
     **Benefits of the Rest.** To start an Extended Rest, you must have at least 1 Hit Point. When you finish the rest, you gain the following benefits:\
@@ -15,7 +15,7 @@
     - Taking any damage
     - 1 hour of walking or other physical exertion
     If you rested at least 1 hour before your interruption, you gain the benefits of a Short Rest. _See also_ "Short Rest." You can resume an Extended Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.
-1. ### Long Rest
+1. ## Long Rest
     Replace the following in the Rules Glossary: After a creature has taken 2 Extended Rests, it may choose to make its third Extended Rest a Long Rest. The rest is taken exactly like an Extended Rest, except that after making their third Extended Rest a Long Rest, they may not do so again for 64 hours.\
     **Benefits of the Rest.** To start a Long Rest, you must have at least 1 Hit Point and have two completed Extended Rests on your counter. When you finish the rest, you gain the following benefits:
     \
@@ -33,23 +33,23 @@
     If you rested at least 1 hour before the interruption, you gain the benefits of a Short Rest. _See also_ “[Short Rest](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ShortRest).”
     \
     You can resume a Long Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.
-1. ###
+1. ## Location and Rest Quality
     The location of your Extended Rest can affect its quality. For example, taking an Extended Rest in a particularly uncomfortable location--such as a failed effort to produce a comfortable campsite in the wilderness--will protect you from Going Without an Extended Rest, but it will not count towards the three Extended Rests required for a [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest). Alternatively, when sleeping in an environment that is Comfortable, a character need only take two Extended Rests to gain the benefit of a [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest). Even more comfortable environments, such as a Wealthy tavern room, could allow a character to gain the benefits of a [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest) with a single Extended Rest.      
-1. ### _
+1. ## Healer's Kit Dependency 
     The party must use a [Healer’s Kit](https://www.dndbeyond.com/equipment/healers-kit) or make a DC 10 medicine check to use [Hit Dice](https://www.dndbeyond.com/sources/phb/step-by-step-characters#HitPointsandHitDice) to heal during a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest).
-1. ### _
+1. ## Suffering from Infections
     If using a medicine check, this check is made after [Hit Dice](https://www.dndbeyond.com/sources/phb/step-by-step-characters#HitPointsandHitDice) are rolled. On a failure, you heal normally, but then take damage equal to half the [Hit Dice](https://www.dndbeyond.com/sources/phb/step-by-step-characters#HitPointsandHitDice) rolled (rounded up, but no Con mod added). For example, if you rolled 4d10+4 healing from hit dice, you would take 2d10 damage.
-1. ### _
+1. ## 72 Hour Adventuring Day Durations
     Almost every effect in the game with a duration of 24 hours should have its duration increased to 72 hours; the rare exceptions to this rule are for spells or effects whose duration isn't based around the adventuring day, but rather some other mechanic--for example, Animal Messenger's duration isn't actually about the adventuring day but rather distance traveled, and as such, its duration will not increase.  
-1. ### _
+1. ## Falling Hurts
     If you take more falling damage than your Con score, you must make a Con save equal to the damage taken or drop to 0 HP and start making [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows).
-1. ### _ 
+1. ## Death Save Order of Operations 
     [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) are always rolled at the start of your turn and are rolled before any other effect that occurs at the start of your turn.
-1. ### _
+1. ## Lingering Death Save Failures
     Failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
-1. ### _
+1. ## Automatic Success/Lingering Injury Exchange
     You may always take an automatic success on a [Death Save](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) in return for a [Lingering Injury](https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop#LingeringInjuries) (rolled from the [DMG](https://www.dndbeyond.com/sources/dmg)).
-1. ### _
+1. ## Critical Miss Crossfire
     When a creature is gaining cover against your ranged attacks from one of your allies, if you roll a natural 1 on your attack, you hit your ally instead.
 
 
