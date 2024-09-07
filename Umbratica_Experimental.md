@@ -5,7 +5,7 @@
 **PhDave:**
 > You conjure spirits from the Elemental Planes that flit around you in a 15-foot Emanation for the duration. Until the spell ends, any attack you make while using Wildshape or with a Spell Attack from a spell found on the Druid Spell List deals an extra 2d8 damage when you hit a creature in the Emanation. This damage is Acid, Cold, Fire, or Lightning (your choice when you make the attack).
 
-The best case for a `Circle of the Moon` `Druid` (I don't see how anyone else would beat it, maybe need to have another look at the star-archer-something) is `Elelphant` which becomes available at `Level 12`. So calculations for levels 12-20 first, before looking at weaker ones (that might be problematic lower levels), as the assumption is that the scaling would mostly break it with higher levels' `Upcasting`.
+The best case for a `Circle of the Moon` `Druid` (I don't see how anyone else would beat it, maybe need to have another look at the star-archer-something) is `Elelphant` which becomes available at `Level 12`. So calculations for levels 12-20 first, before looking at weaker ones (that might be problematic lower levels), as the assumption is that the scaling would mostly break it with higher levels' `Upcasting`. The setup `Turn` is 0 because it needs the `Action` to cast `Conjure Minor Elementals` and the `Bonus Action` to `Wild Shape` into `Elephant`. Every subsequent `Turn` is two `Tusk` `Attack` with `Attack Action` and a `Bonus Action` `Trample` (which is optimistic as it uses full `Movement`, accepts an `Opportunity Attack`, and requires the space for the charge allowing the `Trample`). The lines are `Character Level` and list of average damage bevor `AC` (100% hits).
 
 ### Circle of the Moon (Elephant), CME
 ```wl
