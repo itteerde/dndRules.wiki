@@ -24,3 +24,5 @@ it is every second level as the `Upcasting` (max `Spell Slot`) changes every two
     {20,{0,209,209,209,209,209,209,209,209,209}}
 }
 ```
+
+Those numbers I consider strong but healthy. At +5 `toHit` the higher levels will be reduced to much less than half often. And 100 damage for a `Level 9 Spell Slot` with setup `Turn` and the contingencies the `Elephant` needs is not to much. Additionally while this does not require magical items, it also cannot buffed. Any buff has to come externally, and few will work. As long as there is no stronger alternative I tend to believe this to be healthy numbers.
