@@ -17,7 +17,7 @@ Table[{level,moondruid[level]},{level,12,20,2}]
 it is every second level as the `Upcasting` (max `Spell Slot`) changes every two levels. Once the new simulation tools with proper `toHit` and average enemy `AC` by character level are available more relevant numbers can be produced.
 ```txt
 {
-    {12,{0,{47},{47},{47},{47},{47},{47},{47},{47},{47}}},
+    {12,{0,47,47,47,47,47,47,47,47,47}},
     {14,{0,101,101,101,101,101,101,101,101,101}},
     {16,{0,155,155,155,155,155,155,155,155,155}},
     {18,{0,209,209,209,209,209,209,209,209,209}},
