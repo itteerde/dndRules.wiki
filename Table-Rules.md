@@ -80,21 +80,9 @@
 
 The following firearm and explosive rules replace those found in the *Dungeon Master Guide*.
 
-### Firearms
-
-This campaign uses Mathew Mercer’s firearm rules as its baseline. Those rules can be found here: https://www.dndbeyond.com/subclasses/gunslinger.
-
-Mercer’s “pistol” is known as a “flintlock revolver” and his musket is known as a “long musket.” His blunderbuss has the “two handed” property added to it. A new weapon named the “dragon” has been added to the game. It is a 250gp firearm that weighs 5 lbs, does 2d6 damage, and is one handed, but is otherwise identical to the blunderbuss. The game also includes a “hand cannon,” whose stats are identical to the pistol from the DMG, and an “arquebus,” whose stats are identical to the musket from the DMG. The hand cannon costs 100gp and the arquebus costs 250gp.
-
-The Giff Firearms Mastery feature provides the following benefits instead of what it normally grants in the RAW:
-
-
-<table style="background-color:grey;"><tr><td>Firearms Mastery. You have a mystical connection to firearms that traces back to the gods of the giff, who delighted in such weapons. You have proficiency with all firearms and ignore the misfire property of any firearm. In addition, attacking at long range with a firearm doesn’t impose disadvantage on your attack roll.</td></tr></div></table>
-
-
 ### Explosives
 
-**Bomb:** As an action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 10 feet of that point takes 3d6 fire damage. A successful DC 12 Dexterity saving throw halves the damage.
+**Bomb:** As an attack made as part of the Attack action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 10 feet of that point takes 3d6 fire damage. A successful DC 12 Dexterity saving throw halves the damage.
 
 **Smokepowder:** Smokepowder is chiefly used to propel shot out of the barrels of firearms, or it is formed into a bomb. Smokepowder is sold in small wooden kegs and in water-resistant powder-horns. Characters proficient with Alchemist’s Supplies can craft smokepowder.
 
@@ -117,12 +105,13 @@ A keg holds enough powder to fire shipboard siege weapons. A ship that is not ho
 The following feat replaces "Gunner" from *Tasha’s Cauldron of Everything*.
 
 **Smokepowder Expert**
+_General Feat (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)_
 You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
 following benefits.
-- If you are not already proficient with firearms, you gain proficiency with firearms.
-- Being within 5 feet of a hostile creature doesn’t impose disadvantage on your ranged attack rolls with a one-handed firearm, and if you are wielding a one-handed firearm, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your firearm. If your weapon has the reload property, it must be loaded to make this attack.
-- You do not suffer disadvantage to long-range attacks made with a two-handed firearm or a smokepowder siege weapon.
-- The DC to avoid taking full damage from bombs you throw or smokepowder you ignite is equal to 8 + your proficiency modifier + your Dexterity or Wisdom modifier (your choice).
+- **Ability Score Increase.** Increase your Dexterity score by 1, to a maximum of 20.
+- **Pistoleer.** Being within 5 feet of a hostile creature doesn’t impose disadvantage on your ranged attack rolls with a pistol, and if you are wielding a pistol, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your pistol. 
+- **Musketeer.** Ranged weapon attacks made with a musket deal +1d12 weapon damage. 
+- **Rapid Reloader.** You can fire only two pieces of ammunition from pistols or muskets despite their Loading property when you use an action, a Bonus Action, or a Reaction to fire them, regardless of the number of attacks you can normally make. Each piece of ammunition must be fired from a different weapon. Only one of the two pieces of ammunition may be fired from a musket.
 
 
 ### Alchemist's Supplies
