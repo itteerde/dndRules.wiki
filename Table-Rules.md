@@ -104,9 +104,9 @@ A keg holds enough powder to fire shipboard siege weapons. A ship that is not ho
 
 The following feat replaces "Gunner" from *Tasha’s Cauldron of Everything*.
 
-**Smokepowder Expert**
+**Gunner**
 
-*General Feat* (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)
+*General Feat (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)*
 
 You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
 following benefits.
