@@ -109,7 +109,7 @@ _General Feat (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial w
 You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
 following benefits.
 - **Ability Score Increase.** Increase your Dexterity score by 1, to a maximum of 20.
-- **Pistoleer.** Being within 5 feet of a hostile creature doesn’t impose disadvantage on your ranged attack rolls with a pistol, and if you are wielding a pistol, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your pistol. 
+- **Pistoleer.** When wielding a pistol, you treat them as having the [Light](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Light) weapon property, and if you are wielding a pistol, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your pistol. 
 - **Musketeer.** Ranged weapon attacks made with a musket deal +1d12 weapon damage. 
 - **Rapid Reloader.** You can fire only two pieces of ammunition from pistols or muskets despite their Loading property when you use an action, a Bonus Action, or a Reaction to fire them, regardless of the number of attacks you can normally make. Each piece of ammunition must be fired from a different weapon. Only one of the two pieces of ammunition may be fired from a musket.
 
