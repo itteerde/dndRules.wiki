@@ -105,9 +105,12 @@ A keg holds enough powder to fire shipboard siege weapons. A ship that is not ho
 The following feat replaces "Gunner" from *Tasha’s Cauldron of Everything*.
 
 **Smokepowder Expert**
-\_General Feat (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)_
-\You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
+
+General Feat (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)
+
+You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
 following benefits.
+
 - **Ability Score Increase.** Increase your Dexterity score by 1, to a maximum of 20.
 - **Pistoleer.** When wielding a pistol, you treat them as having the [Light](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Light) weapon property, and if you are wielding a pistol, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your pistol. 
 - **Musketeer.** Ranged weapon attacks made with a musket deal +1d12 weapon damage. 
