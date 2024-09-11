@@ -63,10 +63,6 @@
 1. ### True Polymorph Corrections
     Replace the fourth sentence of "Creature into Creature" from [True Polymorph](https://www.dndbeyond.com/sources/dnd/phb-2024/spell-descriptions#TruePolymorph) with the following: "The target is limited in the actions it can perform by the anatomy of its new form, and it can’t speak or cast spells except as dictated by the new form." Additionally, the third sentence of the spell's description should be changed as follows: "The transformation lasts for the duration or until the target dies or is destroyed, but if you maintain Concentration on this spell for the full duration, the spell becomes semi-permanent." When the spell becomes semi-permanent, its mechanics work as per the 2014 version of the spell with one exception: if the form is dropped to 0 hit points, you revert to your true form with 0 hit points and start making [Death Saving Throws](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#DeathSavingThrow).   
 
-# Foundry Specific
-1. When targeting AoE's `MeasuringTemplate` along grid lines in order to affect more squares, such as a 5ft wide ray hitting all in a 10ft corridor, those being hit *half square* get Advantage for their Saves.
-1. Auras have, if measured with `MeasuringTemplate` a range of Range plus 2.5ft.
-
 
 # Spelljammer
 
