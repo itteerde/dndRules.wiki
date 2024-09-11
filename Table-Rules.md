@@ -68,12 +68,6 @@
 1. Auras have, if measured with `MeasuringTemplate` a range of Range plus 2.5ft.
 
 
-# Rime of the Frostmaiden
-
-1. You can take a total number of quickened [Short Rests](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest) per [Long Rest](https://www.dndbeyond.com/sources/phb/adventuring#LongRest) equal to your prof modifier--these only take 10 minutes to complete.
-1. Any creature that rolls a natural 1 on an attack roll grants advantage on the next attack made against it until the start of its next turn.
-
-
 # Spelljammer
 
 ## Firearms and Explosives in Spelljammer
