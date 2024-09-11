@@ -106,7 +106,7 @@ The following feat replaces "Gunner" from *Tasha’s Cauldron of Everything*.
 
 **Smokepowder Expert**
 
-General Feat (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)
+*General Feat* (Prerequisite: Level 4+, Dexterity 13+, proficiency with Martial weapons)
 
 You are well-versed in the use of smokepowder weapons and wield them with deadly efficiency. You gain the
 following benefits.
