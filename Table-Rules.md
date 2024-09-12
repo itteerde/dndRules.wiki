@@ -104,7 +104,7 @@ following benefits.
 - **Ability Score Increase.** Increase your Dexterity score by 1, to a maximum of 20.
 - **Pistoleer.** When wielding a pistol, you treat it as having the [Light](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Light) weapon property, and if you are wielding a pistol, when a hostile creature moves within 10 feet of you, you can use a reaction to make a ranged weapon attack against that creature with your pistol. 
 - **Musketeer.** Once per turn, you can choose to deal +1d12 weapon damage with a ranged weapon attack made with a musket. 
-- **Rapid Reloader.** You can fire only two pieces of ammunition from pistols or muskets despite their Loading property when you use an action, a Bonus Action, or a Reaction to fire them, regardless of the number of attacks you can normally make. Each piece of ammunition must be fired from a different weapon. Only one of the two pieces of ammunition may be fired from a musket.
+- **Twin Reload.** You can choose to fire up to two pieces of ammunition from pistols or muskets despite their [Loading](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Loading) property when you use an action, a Bonus Action, or a Reaction to fire them. Each piece of ammunition fired using this benefit must be fired from a different weapon, and only one of the two pieces of ammunition fired in this manner may be fired from a musket.
 
 
 ### Alchemist's Supplies
