@@ -13,7 +13,7 @@
     - Rolling Initiative
     - Casting a spell other than a cantrip
     - Taking any damage
-    - 1 hour of walking or other physical exertion\
+    - 1 hour of walking or other physical exertion
     
     If you rested at least 1 hour before your interruption, you gain the benefits of a Short Rest. _See also_ "Short Rest." You can resume an Extended Rest immediately after an interruption. If you do so, the rest requires 1 additional hour per interruption to finish.
 1. ## Long Rest
@@ -30,7 +30,7 @@
     - Rolling [Initiative](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#Initiative)
     - Casting a spell other than a cantrip
     - Taking any damage
-    - 1 hour of walking or other physical exertion\
+    - 1 hour of walking or other physical exertion
     
     If you rested at least 1 hour before the interruption, you gain the benefits of a Short Rest. _See also_ “[Short Rest](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ShortRest).”
     \
