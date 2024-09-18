@@ -47,8 +47,8 @@
     If you take more falling damage than your Con score, you must make a Con save equal to the damage taken or drop to 0 HP and start making [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows).
 1. ## Death Save Order of Operations 
     [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) are always rolled at the start of your turn and are rolled before any other effect that occurs at the start of your turn.
-1. ## Lingering Death Save Failures
-    Failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
+1. ## Exhausting Injuries
+    Whenever you drop to zero hit points, you take one level of [Exhaustion](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ExhaustionCondition). You may choose not to take this level of [Exhaustion](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#ExhaustionCondition) in return for taking a Lingering Injury instead.      
 1. ## Automatic Success/Lingering Injury Exchange
     You may always take an automatic success on a [Death Save](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) in return for a [Lingering Injury](https://www.dndbeyond.com/sources/dmg/dungeon-masters-workshop#LingeringInjuries) (rolled from the [DMG](https://www.dndbeyond.com/sources/dmg)).
 1. ## Critical Miss Crossfire
