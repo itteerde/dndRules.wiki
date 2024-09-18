@@ -69,7 +69,7 @@
 1. ## Lingering Death Save Failures instead of Exhausting Injuries
     Instead of the Exhausting Injuries rule above, Rime of the Frostmaiden uses the following rule: Failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
 
-# Firearms and Explosives in Spelljammer
+# Firearms and Explosives
 
 The following firearm and explosive rules replace those found in the *Dungeon Master Guide*.
 
@@ -93,7 +93,7 @@ A keg holds enough powder to fire shipboard siege weapons. A ship that is not ho
 | Smokepowder, Powder Horn | 35 gp | 2 lb. (full) |
 
 
-### New Feat
+## New Feat
 
 The following feat replaces "Gunner" from *Tasha’s Cauldron of Everything*.
 
@@ -110,7 +110,7 @@ following benefits.
 - **Twin Reload.** You can choose to fire up to two pieces of ammunition from pistols or muskets despite their [Loading](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Loading) property when you use an Action, a Bonus Action, or a Reaction to fire them. Each piece of ammunition fired using this benefit must be fired from a different weapon, and only one of the two pieces of ammunition fired in this manner may be fired from a musket.
 
 
-### Alchemist's Supplies
+## Alchemist's Supplies
 
 The following text replaces that found in *Xanathar’s Guide to Everything*.
 
