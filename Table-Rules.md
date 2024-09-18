@@ -10,7 +10,7 @@
     *Special Features.* Some features are recharged by a Short Rest. If you have such a feature, it recharges in the way specified in its description as if you had taken a Short Rest.\
     \
     **Interrupting the Rest.** An Extended Rest is stopped by the following interruptions:
-    - Rolling Initiative
+    - Rolling [Initiative](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#Initiative)
     - Casting a spell other than a cantrip
     - Taking any damage
     - 1 hour of walking or other physical exertion
