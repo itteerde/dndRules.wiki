@@ -65,17 +65,15 @@
 1. ### True Polymorph Corrections
     Replace the fourth sentence of "Creature into Creature" from [True Polymorph](https://www.dndbeyond.com/sources/dnd/phb-2024/spell-descriptions#TruePolymorph) with the following: "The target is limited in the actions it can perform by the anatomy of its new form, and it can’t speak or cast spells except as dictated by the new form." Additionally, the third sentence of the spell's description should be changed as follows: "The transformation lasts for the duration or until the target dies or is destroyed, but if you maintain Concentration on this spell for the full duration, the spell becomes semi-permanent." When the spell becomes semi-permanent, its mechanics work as per the 2014 version of the spell with one exception: if the form is dropped to 0 hit points, you revert to your true form with 0 hit points and start making [Death Saving Throws](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#DeathSavingThrow).   
 
-# Spelljammer
-1. ## Lingering Death Save Failures
-    Failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
+# Rime of the Frostmaiden
+1. ## Lingering Death Save Failures instead of Exhausting Injuries
+    Instead of the Exhausting Injuries rule above, Rime of the Frostmaiden uses the following rule: Failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
 
-# Spelljammer
-
-## Firearms and Explosives in Spelljammer
+# Firearms and Explosives in Spelljammer
 
 The following firearm and explosive rules replace those found in the *Dungeon Master Guide*.
 
-### Explosives
+## Explosives
 
 **Bomb:** As an attack made as part of the Attack action, a character can light this bomb and throw it at a point up to 60 feet away. Each creature within 10 feet of that point takes 3d6 fire damage. A successful DC 12 Dexterity saving throw halves the damage.
 
