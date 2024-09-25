@@ -43,7 +43,7 @@
 1. ## 72 Hour Adventuring Day Durations
     Almost every effect in the game with a duration of 24 hours should have its duration increased to 72 hours; the rare exceptions to this rule are for spells or effects whose duration isn't based around the adventuring day, but rather some other mechanic--for example, Animal Messenger's duration isn't actually about the adventuring day but rather distance traveled, and as such, its duration will not increase.  
 1. ## Falling Hurts
-    If you take more falling damage than your Con score, you must make a Con save equal to the damage taken or drop to 0 HP and start making [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows).
+    If you take more falling damage than your Constitution score, you must make a Constitution save equal to the damage taken or drop to 0 Hit Points and start making [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows). Creatures with a natural flying speed gain advantage to the Constitution save.
 1. ## Death Save Order of Operations 
     [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) are always rolled at the start of your turn and are rolled before any other effect that occurs at the start of your turn.
 1. ## Exhausting Injuries
