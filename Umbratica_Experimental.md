@@ -10,18 +10,18 @@ The best case for a `Circle of the Moon` `Druid` (I don't see how anyone else wo
 ### Circle of the Moon (Elephant), CME
 ```wl
 (* CME, Wild Shape (Elephant), Attack *)
-moondruid[level_]:=With[{ss=Min[Ceiling[level/2],9]},Join[{0},Table[2(2d[8]+6+(ss-6)2 2d[8])+(2d[10]+6+(ss-3)2 2d[8]),9]]];
+moondruid[level_]:=With[{ss=Min[Ceiling[level/2],9]},Join[{0},Table[2(2d[8]+6+(ss-6)2 2d[8])+(2d[10]+6+(ss-3)2 2d[8])+Piecewise[{{0,level<7},{d[8],level<15},{2d[8],level>=15}}],9]]];
 Table[{level,moondruid[level]},{level,12,20,2}]
 ```
 
 it is every second level as the `Upcasting` (max `Spell Slot`) changes every two levels. Once the new simulation tools with proper `toHit` and average enemy `AC` by character level are available more relevant numbers can be produced.
 ```txt
 {
-   {12, {0, 101, 101, 101, 101, 101, 101, 101, 101, 101}},
-   {14, {0, 155, 155, 155, 155, 155, 155, 155, 155, 155}},
-   {16, {0, 209, 209, 209, 209, 209, 209, 209, 209, 209}},
-   {18, {0, 263, 263, 263, 263, 263, 263, 263, 263, 263}},
-   {20, {0, 263, 263, 263, 263, 263, 263, 263, 263, 263}}
+    {12., {0, 105.5, 105.5, 105.5, 105.5, 105.5, 105.5, 105.5, 105.5, 105.5}}, 
+    {14., {0, 159.5, 159.5, 159.5, 159.5, 159.5, 159.5, 159.5, 159.5, 159.5}}, 
+    {16., {0, 218, 218, 218, 218, 218, 218, 218, 218, 218}}, 
+    {18., {0, 272, 272, 272, 272, 272, 272, 272, 272, 272}}, 
+    {20., {0, 272, 272, 272, 272, 272, 272, 272, 272, 272}}
 }
 ```
 
