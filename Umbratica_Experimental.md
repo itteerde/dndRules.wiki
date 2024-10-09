@@ -25,7 +25,7 @@ it is every second level as the `Upcasting` (max `Spell Slot`) changes every two
 }
 ```
 
-Those numbers I consider strong but healthy. At +5 `toHit` the higher levels will be reduced to much less than half often. And 100 damage for a `Level 9 Spell Slot` with setup `Turn` and the contingencies the `Elephant` needs is not to much. Additionally while this does not require magical items, it also cannot buffed. Any buff has to come externally, and few will work. As long as there is no stronger alternative I tend to believe this to be healthy numbers.
+There were two errors before. Now it is pretty strong to maybe to strong. Still there is a setup Round, so not sure I think it needs to be nerfed more. If it is supposed to, going to 1d8 would work better than odd scaling.
 
 
 # Assumptions
