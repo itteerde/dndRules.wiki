@@ -68,6 +68,8 @@
 1. ## Item Rewrites
 1. ### [Oil](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Oil1SP)
     Replace "Dousing a Creature or an Object" with the following: When you take the [Attack](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#AttackAction) action, you can replace one of your attacks with throwing an Oil flask. Target one creature or object within 20 feet of yourself. The target must succeed on a Dexterity saving throw (DC 8 plus your Dexterity modifier and Proficiency Bonus) or be covered in oil. If the target takes Fire damage before the oil dries (after 1 minute), the target takes an extra 5 Fire damage from burning oil. After taking this damage once, the oil is lit. Once lit, the target cannot take the above listed damage again. They, however, then take 5 points of Fire damage at the end of their turn for 2 turns (or 12 seconds). If a creature takes a [Utilize](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#UtilizeAction) action to douse the flames, the lit target stops taking damage.  
+1. ### [Basic Poison] https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#PoisonBasic100GP
+    Replace the rules for this item with the following: As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute.
 
 # Rime of the Frostmaiden
 1. ## Lingering Death Save Failures instead of Exhausting Injuries
