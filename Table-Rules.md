@@ -62,10 +62,10 @@
 1. ### Conjuration Master Nerf
     Every Conjuration or similarly designed spell with the following sentence--"A creature makes this save only once per turn."--uses the following rule instead: "A creature makes this save only once per round." 
 1. ### Conjure Minor Elementals Nerf
-    Replace the text for this spell with the following: You conjure spirits from the Elemental Planes that flit around you in a 15-foot [Emanation](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#EmanationAreaofEffect) for the duration. Until the spell ends, any attack you make deals an extra 2d8 damage when you hit a creature in the Emanation. This damage is Acid, Cold, Fire, or Lightning (your choice when you make the attack).
-
-In addition, the ground in the Emanation is [Difficult Terrain](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#DifficultTerrain) for your enemies.
-
+    Replace the text for this spell with the following: You conjure spirits from the Elemental Planes that flit around you in a 15-foot [Emanation](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#EmanationAreaofEffect) for the duration. Until the spell ends, any attack you make deals an extra 2d8 damage when you hit a creature in the Emanation. This damage is Acid, Cold, Fire, or Lightning (your choice when you make the attack).\
+    \
+In addition, the ground in the Emanation is [Difficult Terrain](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#DifficultTerrain) for your enemies.\
+    \
 Using a Higher-Level Spell Slot. The damage increases by 1d8 for every two spell levels above 4
 1. ### True Polymorph Corrections
     Replace the fourth sentence of "Creature into Creature" from [True Polymorph](https://www.dndbeyond.com/sources/dnd/phb-2024/spell-descriptions#TruePolymorph) with the following: "The target is limited in the actions it can perform by the anatomy of its new form, and it can’t speak or cast spells except as dictated by the new form." Additionally, the third sentence of the spell's description should be changed as follows: "The transformation lasts for the duration or until the target dies or is destroyed, but if you maintain Concentration on this spell for the full duration, the spell becomes semi-permanent." When the spell becomes semi-permanent, its mechanics work as per the 2014 version of the spell with one exception: if the form is dropped to 0 hit points, you revert to your true form with 0 hit points and start making [Death Saving Throws](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#DeathSavingThrow).   
