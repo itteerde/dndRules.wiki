@@ -69,7 +69,7 @@ Please note that there are many non-lethal options beyond knocking a creature ou
 
 1. ## Spell Rebalances
 1. ### Emanation Master Nerf
-    Every Emanation spell with the following sentence--"A creature makes this save only once per turn."--uses the following rule instead: "A creature makes this save only once per round." 
+    Every [Emanation](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#EmanationAreaofEffect) spell with the following sentence--"A creature makes this save only once per turn."--uses the following rule instead: "A creature makes this save only once per round." 
 1. ### Conjure Minor Elementals Nerf
     Replace the text for this spell with the following: You conjure spirits from the Elemental Planes that flit around you in a 15-foot [Emanation](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#EmanationAreaofEffect) for the duration. Until the spell ends, any attack you make deals an extra 2d8 damage when you hit a creature in the Emanation. This damage is Acid, Cold, Fire, or Lightning (your choice when you make the attack).\
     \
