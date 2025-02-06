@@ -75,7 +75,7 @@ Please note that there are many non-lethal options beyond knocking a creature ou
     \
 In addition, the ground in the Emanation is [Difficult Terrain](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#DifficultTerrain) for your enemies.\
     \
-Using a Higher-Level Spell Slot. The damage increases by 1d8 for every two spell levels above 4.
+Using a Higher-Level Spell Slot. The Emanation's radius increases by 10 feet for every spell slot above 4th.
 1. ### True Polymorph Corrections
     Replace the fourth sentence of "Creature into Creature" from [True Polymorph](https://www.dndbeyond.com/sources/dnd/phb-2024/spell-descriptions#TruePolymorph) with the following: "The target is limited in the actions it can perform by the anatomy of its new form, and it can’t speak or cast spells except as dictated by the new form." Additionally, the third sentence of the spell's description should be changed as follows: "The transformation lasts for the duration or until the target dies or is destroyed, but if you maintain Concentration on this spell for the full duration, the spell becomes semi-permanent." When the spell becomes semi-permanent, its mechanics work as per the 2014 version of the spell with one exception: if the form is dropped to 0 hit points, you revert to your true form with 0 hit points and start making [Death Saving Throws](https://www.dndbeyond.com/sources/dnd/phb-2024/rules-glossary#DeathSavingThrow).   
 1. ## Item Rewrites
