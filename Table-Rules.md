@@ -68,7 +68,6 @@
 Please note that there are many non-lethal options beyond knocking a creature out. Not only do spells like [Sleep](https://www.dndbeyond.com/sources/dnd/phb-2024/spell-descriptions#Sleep) exist, but one could always grapple a target and then tie them up with [Rope](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#Rope1GP) prior to a group making an effort to use skills in order to convince a creature to give up for their own good.
 1. ## Poisoner Feat Buff
 Replace Potent Poison from the [Poisoner](https://www.dndbeyond.com/sources/dnd/phb-2024/feats#Poisoner) feat with the following: When you make a damage roll that deals Poison damage, it ignores Resistance to Poison damage. Additionally, when you would normally apply the Poisoned condition to a creature but that creature is immune to the Poisoned condition, if it is not also immune to Poison damage, you ignore its immunity to the Poisoned condition.
-
 1. ## Spell Rebalances
 1. ### Emanation Master Nerf
     Every [Emanation](https://www.dndbeyond.com/sources/dnd/free-rules/rules-glossary#EmanationAreaofEffect) spell with the following sentence--"A creature makes this save only once per turn."--uses the following rule instead: "A creature makes this save only once per round." 
