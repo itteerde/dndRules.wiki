@@ -85,10 +85,6 @@ Using a Higher-Level Spell Slot. The Emanation's radius increases by 10 feet for
 1. ### [Poison, Basic](https://www.dndbeyond.com/sources/dnd/phb-2024/equipment#PoisonBasic100GP)
     Replace the rules for this item with the following: As a Bonus Action, you can use a vial of Basic Poison to coat one weapon or up to three pieces of ammunition. A creature that takes Piercing or Slashing damage from the poisoned weapon or ammunition takes an extra 1d4 Poison damage. Once applied, the poison retains potency for 1 minute.
 
-# Rime of the Frostmaiden
-1. ## Lingering Death Save Failures instead of Exhausting Injuries
-    Instead of the Exhausting Injuries rule above, Rime of the Frostmaiden uses the following rule: Failed [Death Saves](https://www.dndbeyond.com/sources/basic-rules/combat#DeathSavingThrows) do not go away when you regain consciousness. Rather, they are removed after a [Short Rest](https://www.dndbeyond.com/sources/phb/adventuring#ShortRest). One failed death save may also be removed with a casting of [Lesser Restoration](https://www.dndbeyond.com/spells/lesser-restoration). [Greater Restoration](https://www.dndbeyond.com/spells/greater-restoration) can remove all of them at once.
-
 # Firearms and Explosives
 
 The following firearm and explosive rules replace those found in the *Dungeon Master Guide*.
